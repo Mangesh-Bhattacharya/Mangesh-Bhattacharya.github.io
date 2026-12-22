@@ -8,7 +8,7 @@ Portfolio: https://mangesh-bhattacharya.github.io/
 Medium: https://medium.com/@dorbiter
 
 SUMMARY
-I am an entry-level SOC Analyst and IT Security Analyst in Toronto, Canada. I detect, triage and document threats, and I support the people behind the screens. I bring three security internships at Ameya Data Solutions, two open-source toolkits published with CANARIE, and Python, Bash and Ansible automation across Windows, macOS and Linux. My focus is SIEM alert triage, phishing investigation, vulnerability management, endpoint and identity security, and AWS cloud hardening. I am available full-time, in-person, remote or hybrid. I am a Canadian citizen, so I need no sponsorship in Canada, and I can work in the United States via TN, no sponsorship. My only class in my final term is Tuesday evenings, 6:40 to 9:30 PM.
+I am an entry-level SOC Analyst and IT Security Analyst in Toronto, Canada. I detect, triage and document threats, and I support the people behind the screens. I bring three security internships at Ameya Data Solutions, two open-source toolkits published with CANARIE, and Python, Bash and Ansible automation across Windows, macOS and Linux. My focus is SIEM alert triage, phishing investigation, vulnerability management, endpoint and identity security, and AWS cloud hardening. I am available full-time, in-person, remote or hybrid. I am a Canadian citizen, so I need no sponsorship in Canada, and I can work in the United States via TN, no sponsorship.
 
 SKILLS
 Security Operations: SIEM alert triage (Splunk), log analysis, IDS/IPS, EDR, phishing investigation, incident response, threat hunting, vulnerability management (Trivy, Snyk)

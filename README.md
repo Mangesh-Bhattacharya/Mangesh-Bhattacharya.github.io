@@ -1,94 +1,72 @@
 <div align="center">
 
-<img src="public/favicon.svg" width="72" alt="MB logo" />
-
 # Mangesh Bhattacharya
 
-### Cybersecurity Engineer · AI Threat Detection
+### SOC Analyst & IT Security Analyst
 
-**Securing the systems AI is about to run.**
+Toronto, Ontario, Canada · Canadian citizen, authorized to work in Canada; TN-eligible for the United States
 
-[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-mangesh--bhattacharya.github.io-F5A524?style=for-the-badge&logo=googlechrome&logoColor=1c140d)](https://mangesh-bhattacharya.github.io)
+[![Live Portfolio](https://img.shields.io/badge/Live_Portfolio-mangesh--bhattacharya.github.io-0B2A4A?style=for-the-badge&logo=googlechrome&logoColor=white)](https://mangesh-bhattacharya.github.io)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mangesh--bhattacharya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mangesh-bhattacharya)
 [![GitHub](https://img.shields.io/badge/GitHub-Mangesh--Bhattacharya-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Mangesh-Bhattacharya)
 [![TryHackMe](https://img.shields.io/badge/TryHackMe-TheOrbiter-212C42?style=flat-square&logo=tryhackme&logoColor=white)](https://tryhackme.com/p/TheOrbiter)
-[![Email](https://img.shields.io/badge/Email-Contact-F5A524?style=flat-square&logo=maildotru&logoColor=1c140d)](mailto:mangesh.bhattacharya@ontariotechu.net)
 [![Deploy](https://img.shields.io/github/actions/workflow/status/Mangesh-Bhattacharya/Mangesh-Bhattacharya.github.io/deploy.yml?branch=main&style=flat-square&label=deploy)](https://github.com/Mangesh-Bhattacharya/Mangesh-Bhattacharya.github.io/actions/workflows/deploy.yml)
 
 <br />
 
 <a href="https://mangesh-bhattacharya.github.io">
-  <img src="docs/preview.png" alt="Portfolio preview" width="900" />
+  <img src="assets/portfolio-preview.png" alt="Screenshot of my live portfolio homepage: Mangesh Bhattacharya, SOC Analyst and IT Security Analyst, Toronto" width="900" />
 </a>
+
+*My live portfolio. Click the screenshot to open it.*
 
 </div>
 
 ---
 
-## About
+## About me
 
-MITS-AI graduate student in Canada's first AI-in-Security program (Ontario Tech University), building **AI-driven, cloud-native detection and response systems** across AWS and Azure, with hands-on SOC, DevSecOps and threat-intelligence experience.
+I have completed three security internships triaging SIEM and EDR alerts, hardening AWS environments, and automating vulnerability response. I have two open-source toolkits published with CANARIE and a public GitHub portfolio of working SOC pipelines. I turn alert noise into ranked, explained, ticketed action.
 
-| Metric | Result |
+I am a Research Graduate Student in AI Security at Ontario Tech University (Master of Information Technology Security, AI Stream, expected May 2027), with an Honours Bachelor of Information Technology (Cybersecurity) from Seneca and an Engineering Diploma in Computer Systems Networking and Telecommunications from Humber.
+
+## What is on the site
+
+| Section | What you will find |
 | :-- | :-- |
-| ML detection accuracy | **90%+** |
-| SOC false positives reduced | **38%** |
-| Over-privileged IAM roles cut | **45%** |
-| Manual review effort reduced | **40%** |
+| **Summary** | My background, availability, work status, education, and certifications at a glance |
+| **Competencies** | SOC operations, SIEM and EDR triage, cloud security, IT support, and Python automation |
+| **Experience** | My three security internships: cybersecurity observability and AI, DevSecOps, and data security |
+| **Projects** | 12 curated defensive projects, synced live from my GitHub |
+| **Credentials** | Cisco Certificate in Ethical Hacking, CCSK, Microsoft AZ-900, and CCNA; SC-500 and HTB CPTS in progress |
+| **Contact** | How to reach me for SOC, IT security, and IT support roles |
 
-## What's on the site
-
-| Section | Highlights |
-| :-- | :-- |
-| **[Toolkit](https://mangesh-bhattacharya.github.io/#toolkit)** | AI threat detection, cloud & DevSecOps, offensive security, frameworks |
-| **[Projects](https://mangesh-bhattacharya.github.io/#projects)** | ML-based IDS, GNN network intrusion detection, malware classification, IoT botnet detection, cloud privilege-escalation defense |
-| **[Live Lab](https://mangesh-bhattacharya.github.io/#lab)** | Interactive security terminal and an LLM prompt-injection firewall demo, running in the browser |
-| **[Experience](https://mangesh-bhattacharya.github.io/#experience)** | Cybersecurity observability & AI, DevSecOps, data security |
-| **[Education](https://mangesh-bhattacharya.github.io/#education)** | Ontario Tech University (MITS-AI) · Seneca Polytechnic · Humber Polytechnic |
-| **[Hackathons](https://mangesh-bhattacharya.github.io/#thm)** | TryHackMe paths: Security Engineer, Red Teaming, Offensive Pentesting, DevSecOps |
-| **[Certifications](https://mangesh-bhattacharya.github.io/#certs)** | CEH, CCSK, IBM AI Engineering, Azure Fundamentals, CCNA, ISC2 |
-| **[Contact](https://mangesh-bhattacharya.github.io/#contact)** | Open to cybersecurity, AI-security and cloud-security roles |
+The site is also built for applicant-tracking systems and AI tools: a [plain-text résumé](https://mangesh-bhattacharya.github.io/resume.txt), a [machine-readable profile](https://mangesh-bhattacharya.github.io/llms.txt), structured data, and a discreet on-page assistant that answers questions about my background.
 
 ## Featured projects
 
-- **ML-Based Intrusion Detection System**: real-time anomaly detection at 90%+ accuracy using heuristics, supervised ML and UEBA.
-- **Network Intrusion Detection with Graph Features**: GCN, GraphSAGE and GAT benchmarked against RF/XGBoost on CIC-IDS-2017.
-- **AI-Powered Malware Classifier**: SOAR-integrated pipeline delivering 35% faster detection.
-- **AWS & Azure Privilege-Escalation Defense**: Zero-Trust IAM and segmentation aligned to NIST and CIS.
+- **[Prism Alert Pipeline](https://github.com/Mangesh-Bhattacharya/prism-alert-pipeline)**: my alert pipeline where even a fully injected model cannot silence an alert.
+- **[ServiceNow AI Security](https://github.com/Mangesh-Bhattacharya/servicenow-ai-security)**: my ServiceNow SIR AI triage prototype with ML false-positive reduction, LLM guardrails, and a hash-chained audit log.
+- **[LLM Prompt Injection Firewall](https://github.com/Mangesh-Bhattacharya/llm-prompt-injection-firewall)**: my defence against prompt injection, including Unicode homoglyph and invisible-text bypasses.
+- **[AI Security Telemetry Pipeline](https://github.com/Mangesh-Bhattacharya/ai-security-telemetry-pipeline)**: my pipeline that redacts secrets from security telemetry before they leak.
+- **[SOC Incident Response Pipeline](https://github.com/Mangesh-Bhattacharya/soc-incident-response-pipeline)**: my enrichment and ticketing pipeline that fails closed on malformed threat-intel responses.
 
-See all projects, with live GitHub activity, on the **[portfolio](https://mangesh-bhattacharya.github.io/#projects)**.
+See all 12 projects, with live GitHub sync, on my **[portfolio](https://mangesh-bhattacharya.github.io)**.
 
-## Tech stack
+## How this site is built
 
-![React](https://img.shields.io/badge/React_19-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TanStack](https://img.shields.io/badge/TanStack_Start-FF4154?style=flat-square&logo=reactquery&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-![Bun](https://img.shields.io/badge/Bun-000000?style=flat-square&logo=bun&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+A fast static site (hand-written HTML in `site/`, no framework runtime shipped to visitors), deployed to GitHub Pages by GitHub Actions on every push to `main`. It includes Open Graph and structured data for sharing and search, `robots.txt` and `sitemap.xml`, and the ATS/AI files above.
 
-The site is fully prerendered to static HTML at build time and deployed to GitHub Pages by GitHub Actions. There's no server runtime, no tracking, and no third-party scripts beyond Google Fonts.
-
-## Run locally
-
-```bash
-git clone https://github.com/Mangesh-Bhattacharya/Mangesh-Bhattacharya.github.io.git
-cd Mangesh-Bhattacharya.github.io
-bun install        # or: npm install
-bun run dev        # http://localhost:8080
-bun run build      # static output in dist/client
-```
-
-Portfolio content lives in [`src/data/profile.ts`](src/data/profile.ts). Edit it and push to `main` to redeploy automatically.
-
----
+## Mobile
 
 <div align="center">
-
-**[View the live portfolio →](https://mangesh-bhattacharya.github.io)**
-
-<sub>© Mangesh Bhattacharya · Toronto, Ontario, Canada</sub>
-
+  <img src="assets/portfolio-mobile.png" alt="Screenshot of my portfolio on a phone" width="320" />
 </div>
+
+## Contact
+
+- Portfolio: https://mangesh-bhattacharya.github.io
+- LinkedIn: https://www.linkedin.com/in/mangesh-bhattacharya
+- GitHub: https://github.com/Mangesh-Bhattacharya
+- Email: mangeshb20@gmail.com

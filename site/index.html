@@ -167,18 +167,36 @@ if(/soc|siem|splunk|incident|detection|threat|ransomware|intrusion/.test(t))retu
 if(/ai|llm|prompt|ml|machine/.test(t))return"ai";
 if(/cloud|aws|azure|devsecops|kubernetes|docker/.test(t))return"cloud";
 if(/support|helpdesk|ticket|itsm|servicenow/.test(t))return"support";return"other"}
+function langTags(r){const langs=(r.languages&&r.languages.length)?r.languages:(r.language?[[r.language,100]]:[]);
+return langs.slice(0,5).map(([n,p])=>`<span class="tag">${esc(n)}${r.languages&&p>=1?" · "+Math.round(p)+"%":""}</span>`).join("")}
 function render(){const q=$("#q").value.toLowerCase();
-const list=repos.filter(r=>(filter==="all"||cat(r)===filter)&&(!q||(r.name+" "+(r.description||"")).toLowerCase().includes(q)));
-$("#grid").innerHTML=list.length?list.map(r=>`<div class="card">${FEATURED.includes(r.name)?'<div class="feat">★ MY FEATURED PROJECT</div>':""}
+const list=repos.filter(r=>(filter==="all"||cat(r)===filter)&&(!q||(r.name+" "+(r.description||"")+" "+(r.languages||[]).map(l=>l[0]).join(" ")).toLowerCase().includes(q)));
+$("#grid").innerHTML=list.length?list.map(r=>{const langNames=new Set((r.languages||[[r.language]]).map(l=>String(l[0]||"").toLowerCase()));
+const topics=(r.topics||[]).filter(t=>!langNames.has(t.toLowerCase())).slice(0,4);
+return `<div class="card">${FEATURED.includes(r.name)?'<div class="feat">★ MY FEATURED PROJECT</div>':""}
 <h3>${esc(r.name.replace(/-/g," "))}</h3><p>${esc(r.description||"My project. Open my repository to explore my code and documentation.")}</p>
-<div>${r.language?`<span class="tag">${esc(r.language)}</span>`:""}${(r.topics||[]).slice(0,4).map(t=>`<span class="tag g">${esc(t)}</span>`).join("")}</div>
-<p style="margin-top:12px"><a href="${esc(r.html_url)}" target="_blank" rel="noopener">View my repository →</a>${r.stargazers_count?` · ★ ${r.stargazers_count}`:""}</p></div>`).join("")
+<div>${langTags(r)}${topics.map(t=>`<span class="tag g">${esc(t)}</span>`).join("")}</div>
+<p style="margin-top:12px"><a href="${esc(r.html_url)}" target="_blank" rel="noopener">View my repository →</a>${r.stargazers_count?` · ★ ${r.stargazers_count}`:""}</p></div>`}).join("")
 :'<p class="sub">No project of mine matches that search yet. Try clearing my search.</p>'}
+/* The repos list only carries my primary language (and some of my repos, like vnas,
+   have no topics), so I fetch my real language breakdown per repository, cached
+   for 12 hours so repeat visits do not burn GitHub's rate limit. */
+function enrichLanguages(){let cache={};try{cache=JSON.parse(localStorage.getItem("my-repo-languages-v1")||"{}")}catch(e){}
+const now=Date.now(),jobs=[];
+repos.forEach(r=>{const c=cache[r.name];
+if(c&&c.u===r.updated_at&&now-c.t<432e5){r.languages=c.langs;return}
+if(!r.languages_url)return;
+jobs.push(fetch(r.languages_url).then(x=>x.ok?x.json():Promise.reject(x.status)).then(d=>{
+const total=Object.values(d).reduce((a,b)=>a+b,0)||1;
+r.languages=Object.entries(d).sort((a,b)=>b[1]-a[1]).map(([n,b])=>[n,b/total*100]);
+cache[r.name]={u:r.updated_at,t:now,langs:r.languages}}).catch(()=>{}))});
+render();
+if(jobs.length)Promise.allSettled(jobs).then(()=>{try{localStorage.setItem("my-repo-languages-v1",JSON.stringify(cache))}catch(e){}render()})}
 fetch("https://api.github.com/users/Mangesh-Bhattacharya/repos?per_page=100&sort=updated&type=owner")
 .then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})
-.then(d=>{repos=d.filter(r=>!r.fork&&!r.archived&&r.name!=="Mangesh-Bhattacharya.github.io")
+.then(d=>{repos=d.filter(r=>!r.fork&&!r.archived&&r.name!=="Mangesh-Bhattacharya.github.io"&&r.name!=="Mangesh-Bhattacharya")
 .sort((a,b)=>(FEATURED.includes(b.name)-FEATURED.includes(a.name))||new Date(b.updated_at)-new Date(a.updated_at));
-$("#repocount").textContent=d.length;$("#pnote").textContent=`Showing ${repos.length} of my public repositories, loaded live from my GitHub just now. My newest work appears here automatically.`;render()})
+$("#repocount").textContent=d.length;$("#pnote").textContent=`Showing ${repos.length} of my public repositories, loaded live from my GitHub just now, with my real programming languages on every card. My newest work appears here automatically.`;enrichLanguages()})
 .catch(()=>{repos=FALLBACK;$("#pnote").textContent="GitHub is rate-limiting my live feed right now, so I am showing my featured six. Refresh in a little while for my full live grid.";render()});
 $("#q").oninput=render;$$(".fbtn").forEach(b=>b.onclick=()=>{$$(".fbtn").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.f;render()});
 /* terminal */

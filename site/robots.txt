@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mangesh-bhattacharya.github.io/sitemap.xml

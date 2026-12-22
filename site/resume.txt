@@ -1,0 +1,56 @@
+MANGESH BHATTACHARYA
+Entry-Level SOC Analyst | IT Security Analyst | IT Support Specialist
+Toronto, Ontario, Canada
+Email: mangeshb20@gmail.com
+LinkedIn: https://www.linkedin.com/in/mangesh-bhattacharya
+GitHub: https://github.com/Mangesh-Bhattacharya
+Portfolio: https://mangesh-bhattacharya.github.io/
+Medium: https://medium.com/@dorbiter
+
+SUMMARY
+I am an entry-level SOC Analyst and IT Security Analyst in Toronto, Canada. I detect, triage and document threats, and I support the people behind the screens. I bring three security internships at Ameya Data Solutions, two open-source toolkits published with CANARIE, and Python, Bash and Ansible automation across Windows, macOS and Linux. My focus is SIEM alert triage, phishing investigation, vulnerability management, endpoint and identity security, and AWS cloud hardening. I am available full-time, in-person, remote or hybrid. I am a Canadian citizen, so I need no sponsorship in Canada, and I can work in the United States via TN, no sponsorship. My only class in my final term is Tuesday evenings, 6:40 to 9:30 PM.
+
+SKILLS
+Security Operations: SIEM alert triage (Splunk), log analysis, IDS/IPS, EDR, phishing investigation, incident response, threat hunting, vulnerability management (Trivy, Snyk)
+Cloud and Identity: AWS (EC2, S3, VPC, IAM, security groups), Active Directory, Windows Server, Group Policy (lab practice), MFA, access reviews
+Monitoring and Ticketing: ELK, OpenSearch/Kibana, Fluent Bit, ServiceNow, Jira, Confluence, ITSM
+Automation and Frameworks: Python, Bash, PowerShell, Ansible, Docker, FastAPI; NIST, CIS, GDPR
+Endpoints and Networks: Windows, macOS, Linux, endpoint hardening, patch management, TCP/IP, DNS, DHCP, Wi-Fi, VPN
+IT Support: I help users patiently, document my tickets clearly, and follow through until my issue is resolved.
+
+EXPERIENCE
+Cybersecurity Observability & AI Engineer Intern, Ameya Data Solutions (Jan 2025 - Apr 2025)
+- I built real-time monitoring pipelines combining SIEM, IDS/IPS, EDR and cloud telemetry with AI-assisted anomaly detection, cutting false positives by 30%.
+- I hardened AWS IAM, VPC segmentation and security groups against NIST and CIS guidance, reducing misconfigurations by 69%, and I wrote the runbook my team kept using.
+
+DevSecOps Engineer Intern, Ameya Data Solutions (May 2024 - Aug 2024)
+- I built two open-source cloud-security toolkits published through CANARIE's BoosterPacks program.
+- I automated detection and response for 500+ CVEs with Python EDR tooling and Snyk, and my Ansible playbooks enforced secure configuration and patching.
+
+Data Security Analyst Intern, Ameya Data Solutions (Sept 2023 - Dec 2023)
+- I analyzed vulnerability and access data in Python and fed Fluent Bit logs into OpenSearch/Kibana dashboards.
+- I ran vulnerability assessments across 50+ Windows, Linux and macOS systems.
+
+IT and AV Support Volunteer, Vedanta Society of Toronto (2018 - Present)
+- I provide IT and AV support for 1,500+ community members and maintain my community's Wi-Fi network and website.
+- I secure my website and payment portal and handle sensitive information with discretion.
+
+PROJECTS
+- SOC Incident Response Pipeline: https://github.com/Mangesh-Bhattacharya/soc-incident-response-pipeline
+- ServiceNow AI Security: https://github.com/Mangesh-Bhattacharya/servicenow-ai-security
+- AI Security Telemetry Pipeline: https://github.com/Mangesh-Bhattacharya/ai-security-telemetry-pipeline
+- Prism Alert Pipeline: https://github.com/Mangesh-Bhattacharya/prism-alert-pipeline
+- LLM Prompt Injection Firewall: https://github.com/Mangesh-Bhattacharya/llm-prompt-injection-firewall
+- Healthcare IT Support Automation: https://github.com/Mangesh-Bhattacharya/healthcare-it-support-automation
+
+CERTIFICATIONS
+Held: CCSK (Certificate of Cloud Security Knowledge); Microsoft AZ-900 Azure Fundamentals; CCNA (Cisco Certified Network Associate); Cisco Certificate in Ethical Hacking (Offensive Security)
+In progress (not yet held): Microsoft SC-500; HTB CPTS (Certified Penetration Testing Specialist)
+
+EDUCATION
+Master of Information Technology Security (AI Stream), Ontario Tech University (completing May 2027)
+Honours Bachelor of IT (Cybersecurity), Seneca Polytechnic (Aug 2025)
+Engineering Diploma, Computer Systems Networking and Telecommunications, Humber Polytechnic (May 2021)
+
+AVAILABILITY AND WORK AUTHORIZATION
+Available full-time, in-person, remote or hybrid. Canadian citizen, no sponsorship needed in Canada. United States via TN, no sponsorship. Open to relocation.

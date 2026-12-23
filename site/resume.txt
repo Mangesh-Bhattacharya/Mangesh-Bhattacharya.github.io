@@ -12,7 +12,7 @@ I am a SOC Analyst and IT Security Analyst in Toronto, Canada. I detect, triage 
 
 SKILLS
 Security Operations: SIEM alert triage (Splunk), log analysis, IDS/IPS, EDR, phishing investigation, incident response, threat hunting, vulnerability management (Trivy, Snyk)
-Cloud and Identity: AWS (EC2, S3, VPC, IAM, security groups), Active Directory, Windows Server, Group Policy (lab practice), MFA, access reviews
+Cloud and Identity: AWS (EC2, S3, VPC, IAM, security groups), Active Directory, Windows Server, Group Policy (lab practice), Microsoft 365 administration (bachelor's internship), MFA, access reviews
 Monitoring and Ticketing: ELK, OpenSearch/Kibana, Fluent Bit, ServiceNow, Jira, Confluence, ITSM
 Automation and Frameworks: Python, Bash, PowerShell, Ansible, Docker, FastAPI; NIST, CIS, GDPR
 Endpoints and Networks: Windows, macOS, Linux, endpoint hardening, patch management, TCP/IP, DNS, DHCP, Wi-Fi, VPN
@@ -31,6 +31,9 @@ Data Security Analyst Intern, Ameya Data Solutions (Sept 2023 - Dec 2023)
 - I analyzed vulnerability and access data in Python and fed Fluent Bit logs into OpenSearch/Kibana dashboards.
 - I ran vulnerability assessments across 50+ Windows, Linux and macOS systems.
 
+Technology Associate, Staples Canada (Nov 2016 - Aug 2019)
+- I supported customers with computers, printers, networking and software setup, diagnosing issues in person and explaining fixes in plain language.
+
 IT and AV Support Volunteer, Vedanta Society of Toronto (2018 - Present)
 - I provide IT and AV support for 1,500+ community members and maintain my community's Wi-Fi network and website.
 - I secure my website and payment portal and handle sensitive information with discretion.
@@ -44,7 +47,7 @@ PROJECTS
 - Healthcare IT Support Automation: https://github.com/Mangesh-Bhattacharya/healthcare-it-support-automation
 
 CERTIFICATIONS
-Held: CCSK (Certificate of Cloud Security Knowledge); Microsoft AZ-900 Azure Fundamentals; CCNA (Cisco Certified Network Associate); Cisco Certificate in Ethical Hacking (Offensive Security)
+Held: PCEP Certified Entry-Level Python Programmer (2021); Foundations of Space and Cybersecurity (Ontario Tech); CCSK (Certificate of Cloud Security Knowledge); Microsoft AZ-900 Azure Fundamentals; CCNA (Cisco Certified Network Associate); Cisco Certificate in Ethical Hacking (Offensive Security)
 In progress (not yet held): Microsoft SC-500; HTB CPTS (Certified Penetration Testing Specialist)
 
 EDUCATION

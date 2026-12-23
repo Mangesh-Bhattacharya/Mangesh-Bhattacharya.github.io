@@ -4,6 +4,7 @@
 
 ## About me
 - I detect, triage and document threats, and I support the people behind the screens.
+- I bring three security internships, Technology Associate experience at Staples Canada (Nov 2016 to Aug 2019), and Microsoft 365 administration from my bachelor's internship.
 - I bring three security internships at Ameya Data Solutions, two open-source toolkits published with CANARIE, and Python, Bash and Ansible automation across Windows, macOS and Linux.
 - My focus is SIEM alert triage, phishing investigation, vulnerability management, endpoint and identity security, and AWS cloud hardening.
 - I am a Research Graduate Student in AI Security at Ontario Tech University.

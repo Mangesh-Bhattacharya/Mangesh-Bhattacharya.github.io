@@ -252,6 +252,26 @@ footer a:hover{text-decoration:underline}
 .oneline{white-space:nowrap;font-size:clamp(12px,1.45vw,15px)}
 @media(max-width:820px){.oneline{white-space:normal}}
 </style>
+
+<style>
+/* Unique transition: north-compass sweep. A thin bearing line draws across each
+   section head while content rises in sequence, like an alert moving through triage. */
+section{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.22,.8,.24,1)}
+section.in{opacity:1;transform:none}
+.sec-head{position:relative;overflow:hidden}
+.sec-head::after{content:"";position:absolute;left:0;bottom:-2px;height:2px;width:100%;background:linear-gradient(90deg,#10b981,#1d5fa8);transform:scaleX(0);transform-origin:left;transition:transform 1s cubic-bezier(.22,.8,.24,1) .15s}
+section.in .sec-head::after{transform:scaleX(1)}
+section.in .comp,section.in .cred,section.in .edu,section.in .lab{animation:rise .6s ease both}
+section.in .comp:nth-child(2),section.in .lab:nth-child(2){animation-delay:.08s}
+section.in .comp:nth-child(3),section.in .lab:nth-child(3){animation-delay:.16s}
+section.in .comp:nth-child(4),section.in .lab:nth-child(4){animation-delay:.24s}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.labgrid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:16px}
+.lab{background:#fff;border:1px solid var(--line);border-left:4px solid #10b981;border-radius:8px;padding:18px}
+.lab b{font-family:var(--head);color:var(--navy)}
+.lab small{display:block;color:var(--mut);margin-top:6px;line-height:1.5}
+@media(prefers-reduced-motion:reduce){section{opacity:1;transform:none;transition:none}.sec-head::after{transition:none;transform:scaleX(1)}section.in .comp,section.in .cred,section.in .edu,section.in .lab{animation:none}}
+</style>
 </head>
 <body>
 
@@ -266,7 +286,7 @@ footer a:hover{text-decoration:underline}
  <nav class="links">
   <a href="#summary">Summary</a><a href="#competencies">Competencies</a>
   <a href="#experience">Experience</a><a href="#projects">Projects</a>
-  <a href="#credentials">Credentials</a>
+  <a href="#labs">Labs</a><a href="#credentials">Credentials</a>
   <a class="navcta" href="#contact">Contact</a>
  </nav>
 </div></header>
@@ -417,6 +437,7 @@ footer a:hover{text-decoration:underline}
     <div class="cred"><span class="tag t-held">Held</span><div><b>Microsoft AZ-900</b><small>Azure Fundamentals</small></div></div>
     <div class="cred"><span class="tag t-held">Held</span><div><b>CCNA</b><small>Cisco Certified Network Associate</small></div></div>
     <div class="cred"><span class="tag t-held">Held</span><div><b>Cisco Certificate in Ethical Hacking</b><small>Offensive Security</small></div></div>
+    <div class="cred"><span class="tag t-held">Held</span><div><b>PCEP</b><small>Certified Entry-Level Python Programmer, 2021</small></div></div>
     <div class="cred"><span class="tag t-held">Held</span><div><b>Foundations of Space &amp; Cybersecurity</b><small>Ontario Tech University, Continuous Learning</small></div></div>
     <div class="cred"><span class="tag t-prog">In Progress</span><div><b>Microsoft SC-500</b><small>Cloud and AI Security Engineer Associate — examination scheduled January 2027</small></div></div>
     <div class="cred"><span class="tag t-prog">In Progress</span><div><b>HTB CPTS</b><small>Hack The Box Certified Penetration Testing Specialist</small></div></div>
@@ -428,6 +449,40 @@ footer a:hover{text-decoration:underline}
     <div class="edu"><span class="yr">May 2021</span><b>Engineering Diploma — Computer Systems Networking &amp; Telecommunications</b><small>Humber Polytechnic</small></div>
     <div class="edu"><span class="yr">Publications</span><b>Security write-ups and Hack The Box walkthroughs</b><small>Published on Medium: <a href="https://medium.com/@dorbiter" target="_blank" rel="noopener">medium.com/@dorbiter</a></small></div>
    </div>
+  </div>
+ </section>
+
+
+ <!-- LABS -->
+ <section id="labs">
+  <div class="sec-head"><h2>Labs &amp; Training</h2></div>
+  <p>I train and practise on these platforms, the same way I work: reproduce, understand, write it down. I link only profiles I can verify.</p>
+  <div class="labgrid">
+   <div class="lab"><b><a href="https://tryhackme.com/p/TheOrbiter" target="_blank" rel="noopener">TryHackMe — TheOrbiter</a></b><small>My SOC, detection, and offensive paths: Security Engineer, Red Teaming, Offensive Pentesting, DevSecOps.</small></div>
+   <div class="lab"><b>Hack The Box</b><small>I solve machines and publish walkthroughs on my YouTube channel and Medium.</small></div>
+   <div class="lab"><b><a href="https://play.picoctf.org/users/p4cketst0rm" target="_blank" rel="noopener">picoCTF — p4cketst0rm</a></b><small>My CTF training across web, crypto, and forensics.</small></div>
+   <div class="lab"><b>OverTheWire</b><small>My Linux wargames: <a href="https://overthewire.org/wargames/bandit/" target="_blank" rel="noopener">Bandit</a>, <a href="https://overthewire.org/wargames/leviathan/" target="_blank" rel="noopener">Leviathan</a>, <a href="https://overthewire.org/wargames/behemoth/" target="_blank" rel="noopener">Behemoth</a>, <a href="https://overthewire.org/wargames/semtex/" target="_blank" rel="noopener">Semtex</a>, and <a href="https://overthewire.org/wargames/krypton/" target="_blank" rel="noopener">Krypton</a>.</small></div>
+  </div>
+ </section>
+
+ <!-- RECORD -->
+ <section id="record">
+  <div class="sec-head"><h2>My Record</h2></div>
+  <div class="labgrid">
+   <div class="lab"><b>Two open-source toolkits with CANARIE</b><small>My AWS and ELK observability and threat-intelligence work, published for small and medium-sized organizations.</small></div>
+   <div class="lab"><b>Three security internships</b><small>My SIEM and EDR triage, AWS hardening, and vulnerability automation at Ameya Data Solutions.</small></div>
+   <div class="lab"><b>IT Security Volunteer since 2018</b><small>My network, A/V, website, and IT support work for the Vedanta Society of Toronto.</small></div>
+   <div class="lab"><b>12 public defensive projects</b><small>My tested SOC, AI-security, and cloud pipelines, synced live from my GitHub above.</small></div>
+  </div>
+ </section>
+
+ <!-- NEXT -->
+ <section id="next">
+  <div class="sec-head"><h2>What I Am Doing Next</h2></div>
+  <div class="labgrid">
+   <div class="lab"><b>Full-time SOC and IT security roles</b><small>I am available now, remote, hybrid, or on-site in the GTA, and open to relocation.</small></div>
+   <div class="lab"><b>Microsoft SC-500 and HTB CPTS</b><small>My cloud-security and penetration-testing certifications, both in progress.</small></div>
+   <div class="lab"><b>Labs, write-ups, and open source</b><small>My ongoing training and public projects, documented as I learn.</small></div>
   </div>
  </section>
 
@@ -591,5 +646,10 @@ var FALLBACK="Thank you for the question — I would be glad to answer that pers
 })();
 </script>
 <script src="resume-data.js?v=20261221-corporate"></script><script>function downloadResume(){var b=atob(window.RESUME_PDF_B64),a=new Uint8Array(b.length);for(var i=0;i<b.length;i++)a[i]=b.charCodeAt(i);var u=URL.createObjectURL(new Blob([a],{type:"application/pdf"})),l=document.createElement("a");l.href=u;l.download="Mangesh_Bhattacharya_Resume.pdf";document.body.appendChild(l);l.click();l.remove();setTimeout(function(){URL.revokeObjectURL(u)},4000)}</script>
+
+<script>
+(function(){var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.12});
+document.querySelectorAll('section').forEach(function(el){io.observe(el);});})();
+</script>
 </body>
 </html>

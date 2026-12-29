@@ -8,7 +8,7 @@ Portfolio: https://mangesh-bhattacharya.github.io/
 Medium: https://medium.com/@dorbiter
 
 SUMMARY
-I am a SOC Analyst and IT Security Analyst in Toronto, Canada. I detect, triage and document threats, and I support the people behind the screens. I bring three security internships at Ameya Data Solutions, two open-source toolkits published with CANARIE, and Python, Bash and Ansible automation across Windows, macOS and Linux. My focus is SIEM alert triage, phishing investigation, vulnerability management, endpoint and identity security, and AWS cloud hardening. I am available full-time, in-person, remote or hybrid. I am a Canadian citizen, so I need no sponsorship in Canada, and I can work in the United States via TN, no sponsorship.
+I am a SOC Analyst and IT Security Analyst in Toronto, Canada. I completed three security internships at Ameya Data Solutions and worked on two open-source toolkits published with CANARIE. I automate with Python, Bash and Ansible on Windows, macOS and Linux. My focus is SIEM alert triage, phishing investigation, vulnerability management, endpoint and identity security, and AWS cloud hardening. I am available full-time, in-person, remote or hybrid. I am a Canadian citizen, so I need no sponsorship in Canada, and I can work in the United States via TN, no sponsorship.
 
 SKILLS
 Security Operations: SIEM alert triage (Splunk), log analysis, IDS/IPS, EDR, phishing investigation, incident response, threat hunting, vulnerability management (Trivy, Snyk)
@@ -16,7 +16,7 @@ Cloud and Identity: AWS (EC2, S3, VPC, IAM, security groups), Active Directory, 
 Monitoring and Ticketing: ELK, OpenSearch/Kibana, Fluent Bit, ServiceNow, Jira, Confluence, ITSM
 Automation and Frameworks: Python, Bash, PowerShell, Ansible, Docker, FastAPI; NIST, CIS, GDPR
 Endpoints and Networks: Windows, macOS, Linux, endpoint hardening, patch management, TCP/IP, DNS, DHCP, Wi-Fi, VPN
-IT Support: I help users patiently, document my tickets clearly, and follow through until my issue is resolved.
+IT Support: end-user support, troubleshooting, ticket documentation
 
 EXPERIENCE
 Cybersecurity Observability & AI Engineer Intern, Ameya Data Solutions (Jan 2025 - Apr 2025)
@@ -35,8 +35,8 @@ Technology Associate, Staples Canada (Nov 2016 - Aug 2019)
 - I supported customers with computers, printers, networking and software setup, diagnosing issues in person and explaining fixes in plain language.
 
 IT and AV Support Volunteer, Vedanta Society of Toronto (2018 - Present)
-- I provide IT and AV support for 1,500+ community members and maintain my community's Wi-Fi network and website.
-- I secure my website and payment portal and handle sensitive information with discretion.
+- I provide IT and AV support for 1,500+ community members and maintain the Wi-Fi network and website.
+- I help secure the website and payment portal and handle confidential information.
 
 PROJECTS
 - SOC Incident Response Pipeline: https://github.com/Mangesh-Bhattacharya/soc-incident-response-pipeline

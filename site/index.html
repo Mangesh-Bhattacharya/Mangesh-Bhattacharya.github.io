@@ -328,6 +328,28 @@ section.in .comp:nth-child(4),section.in .lab:nth-child(4){animation-delay:.24s}
 
 <main class="wrap">
 
+ <!-- TOP 3 DEMOS -->
+ <section id="demos">
+  <div class="sec-head"><h2>Start Here: Three Live Demos</h2><span class="note">Problem, build, result</span></div>
+  <div class="pgrid">
+   <article class="card"><h3>Bug Bounty Triage Assistant</h3>
+    <p><b>Problem:</b> Researcher reports arrive duplicated, unscored, and without reproduction evidence.</p>
+    <p><b>Built:</b> Report intake with duplicate detection, safe lab reproduction checklist, CVSS 3.1/4.0 scoring, and ticket generation with affected asset and remediation steps.</p>
+    <p><b>Result:</b> 28 automated tests; sample duplicate flagged at 0.91 similarity. Synthetic lab data only, nothing uploaded.</p>
+    <div class="foot"><span>Live demo deploying</span><a href="https://github.com/Mangesh-Bhattacharya/Bug-Bounty-Triage-Assistant" target="_blank" rel="noopener">GitHub</a></div></article>
+   <article class="card"><h3>LLM Prompt-Injection Firewall</h3>
+    <p><b>Problem:</b> Prompt injection is the top OWASP LLM risk, and Unicode tricks bypass plain text filters.</p>
+    <p><b>Built:</b> Offline detector with pattern matching, heuristics, TF-IDF similarity, and Unicode normalization for homoglyph, zero-width, and tag-character bypasses. FastAPI, CLI, and web playground.</p>
+    <p><b>Result:</b> 58 automated tests; reproduced bypasses that scored allow/0 now detected. Run the demo with one Docker command.</p>
+    <div class="foot"><a href="https://github.com/Mangesh-Bhattacharya/llm-prompt-injection-firewall" target="_blank" rel="noopener">GitHub + demo setup</a></div></article>
+   <article class="card"><h3>SOC Incident Response Pipeline</h3>
+    <p><b>Problem:</b> The first pass on a SOC alert is mechanical: hash lookup, IP lookup, escalation call, ticket.</p>
+    <p><b>Built:</b> Splunk detection to VirusTotal/AbuseIPDB enrichment, transparent 0-100 severity scoring, fail-closed escalation, and Jira ticket creation only at score 40 or above.</p>
+    <p><b>Result:</b> 33 tests on main, 41 on the hardening branch; enrichment failure creates a ticket instead of dropping the alert.</p>
+    <div class="foot"><a href="https://dorbiter.medium.com/automating-the-first-pass-my-soc-incident-response-pipeline-0d14e851ea4f" target="_blank" rel="noopener">Case study</a><a href="https://github.com/Mangesh-Bhattacharya/soc-incident-response-pipeline" target="_blank" rel="noopener">GitHub</a></div></article>
+  </div>
+ </section>
+
  <!-- SUMMARY -->
  <section id="summary">
   <div class="sec-head"><h2>Professional Summary</h2></div>
